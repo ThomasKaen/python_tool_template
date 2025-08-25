@@ -1,0 +1,8 @@
+{
+  "full_name": "Tamas Kiss",
+  "email": "thomas.kaen.freelance@gmail.com",
+  "project_name": "My Tool",
+  "project_slug": "{{ cookiecutter.project_name|lower|replace(' ', '_') }}",
+  "description": "A small utility tool",
+  "version": "0.1.0"
+}
